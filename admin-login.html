@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Login</title>
+  <link rel="stylesheet" href="admin.css">
+ <link rel="icon" type="image/png" href="./images/logo_ecom.png">
+
+</head>
+<body>
+
+  <div class="login-box">
+    <img src="./images/newlogo.png" height="60px" width="160px" alt="">
+    <h1 style="color: #CE9129; ">Admin Login</h1>
+    <input type="text" id="username" placeholder="Enter Username">
+    <input type="password" id="password" placeholder="Enter Password">
+    <button onclick="adminLogin()">Login</button>
+    <p id="error" style="color:red; font-weight: 600;"></p>
+  </div>
+
+  <script>
+    function adminLogin() {
+      const user = document.getElementById("username").value;
+      const pass = document.getElementById("password").value;
+
+      const adminUser = "admin";
+      const adminPass = "12345";
+
+      if (user === adminUser && pass === adminPass) {
+        localStorage.setItem("isAdminLoggedIn", "true");
+        window.location.href = "index.html"; 
+      } else {
+        document.getElementById("error").innerText = "Invalid credentials! Please Try Again";
+      }
+    }
+
+    if (localStorage.getItem("isAdminLoggedIn") === "true") {
+      window.location.href = "index.html";
+    }
+  </script>
+
+</body>
+</html>

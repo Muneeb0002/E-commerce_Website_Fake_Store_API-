@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce Store</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="./images/logo_ecom.png">
+</head>
+
+<body>
+    <header class="container">
+        <div class="navbar">
+            <div class="logo">
+                <img src="./images/newlogo.png" alt="" height="50px" width="140px">
+            </div>
+            <ul class="unorder-list">
+                <li>Home</li>
+                <li>Categories</li>
+                <li><a style="color: white;"  href="#" id="aboutBtn">About</a></li>
+            </ul>
+            <!-- Button to Open Modal -->
+            <button onclick="logoutAdmin()" class="logout-btn">
+        Logout
+    </button>
+            <button type="button" class="btn btn-primary cart" data-bs-toggle="modal" data-bs-target="#cartModal">
+                <img src="./images/shopping-bag.png" alt="cart" height="40" width="40">
+            </button>
+
+            <!-- Modal -->
+            <div class="modal fade" id="cartModal" tabindex="-1" aria-labelledby="cartModalLabel" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="cartModalLabel">Your Cart</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                            Cart is empty!
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Button trigger modal -->
+
+        <div class="modal" id="aboutModal">
+            <div class="modal-content">
+                <h2 style="overflow-y: hidden;font-family: Roboto, sans-serif; font-weight: 600;">ABOUT US</h2>
+                <img src="./images/newlogo.png" height="100px" width="210px" style="margin-left: 180px;" alt="">
+                <br>
+                <h3 style="overflow-y: hidden;">Welcome to <b>Trends Onn</b>! <br> Your one-stop shop for everything
+                    trendy 🚀</h3>
+                <button class="close-btn" onclick="closeModal()">Close</button>
+            </div>
+        </div>
+
+
+    </header>
+    <section class="hero-section">
+        <div class="banner-text">
+            <h1 class="main-heading">Welcome To MyStore</h1>
+            <h2 class="sub-heading  animate__animated  animate__bounceInRight">Summer Sale Upto 40% off </h2>
+            <p class="para">Shop the latest products at best price.</p>
+            <button id="btn" href="#list-product" onclick="scrollToSection()">Shop Now</button>
+        </div>
+    </section>
+
+    <section id="list-product">
+        <h1 id="about" style="text-align: center; overflow-y: hidden; color: #CE9129; ">Our products</h1>
+        <div id="product-list" class="product-grid">
+
+        </div>
+    </section>
+    <section class="delivery-services">
+        <ul class="service-list">
+            <li>🚚 Free Delivery</li>
+            <li>🔄 Easy Returns</li>
+            <li>💳 Secure Payment</li>
+            <li>📞 24/7 Support</li>
+        </ul>
+    </section>
+    <section class="hero-section-subscribe">
+        <h3 class="subscribe-heading animate__animated animate__flash">Subscribe For Offers</h3>
+        <input type="text" placeholder="Enter your email" class="input">
+        <button class="btn-subscribe">Subscribe</button>
+    </section>
+
+    <footer class="footer">
+        <ul class="social-list">
+            <li>
+                <a href="https://www.linkedin.com/in/muneeb-sheikh-18b2b8320?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                    target="_blank">
+                    <img style="cursor: pointer;" src="./images/linkedin.png" alt="" width="50px" height="50px">
+                </a>
+            </li>
+            <li>
+                <a href="https://github.com/Muneeb0002" target="_blank">
+                    <img src="./images/github.png" alt="" width="50px" height="50px">
+                </a>
+            </li>
+        </ul>
+        <p>250 Executive Park Blvd ,Siute 3400 * Karachi</p>
+        <div class="contacts">
+            <p>📞 0328-XXXXXXX</p>
+            <p>💳 smmuneeb999@gmail.com</p>
+        </div>
+        <img src="./images/newlogo.png" height="100px" width="230px" alt="">
+        <br>
+        <br>
+        <p>© 2025 MyStore. All rights reserved</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
